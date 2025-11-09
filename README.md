@@ -21,7 +21,6 @@
   <i>Projetos desenvolvidos no curso da Data Science Academy, utilizando Power BI para análises financeiras, comerciais, industriais e muito mais.</i>
 </p>
 
----
 
 ## Sobre Mim
 
@@ -37,64 +36,64 @@ Sou **Larissa dos Santos Silva**, apaixonada por dados, BI e storytelling. Aqui 
 📄 [`Visualizar PDF`](FINALIZAÇÃO%20LAB%2001.pdf)  
 > Análise de vendas por país, categoria, prioridade e segmento.
 
----
+<br>
 
 ### 🔹 Laboratório 02 - Análise de Lucro, Custo e Envio  
 📄 [`Visualizar PDF`](LAB%2002%20FINALIZADO.pdf)  
 > Dashboard com KPIs de envio, custo e margem de lucro por mercado e período.
 
----
+<br>
 
 ### 🔹 Mini Laboratório 03 - Balanço Patrimonial  
 📄 [`Visualizar PDF`](MINI%20LAB%2003%20COMPLETO.pdf)  
 > Visualização de balanço patrimonial com dados de ativos, passivos e capital social.
 
----
+<br>
 
 ### 🔹 Mini Projeto 01 - Dashboard Comercial  
 📄 [`Visualizar PDF`](MINI%20PROJETP%2001%20FINALIZADO.pdf)  
 > Visualização de desempenho por região, vendedor e segmento.
 
----
+<br>
 
 ### 🔹 Mini Projeto 02 - Desempenho de Vendas  
 📄 [`Visualizar PDF`](MINI%20PROJETO%2002%20FINALIZADO.pdf)  
 > Análise de vendas por categoria, fabricante, ponto de venda e vendedor.
 
----
+<br>
 
 ### 🔹 Mini Projeto 04 - Performance por Produto  
 📄 [`Visualizar PDF`](MINI-PROJETO%2004%20COMPLETO.pdf)  
 > Visual com insights de performance por produto, faixa de vendas e canais.
 
----
+<br>
 
 ### 🔹 Mini Projeto 05 - Análise de Distribuição  
 📄 [`Visualizar PDF`](MINI%20PROJETO%2005%20COMPLETO.pdf)  
 > Análise de distribuição de produtos e impacto regional.
 
----
+<br>
 
 ### 🔹 Mini Projeto 06 - Mercado de Ações com Storytelling  
 📄 [`Visualizar PDF`](MINI%20PROJ%2006%20COMPLETO.pdf)  
 > Variação de preços, volume e fechamento mensal de ações de empresas como Tesla, IBM e Microsoft.
 
----
+<br>
 
 ### 🔹 Laboratório 08 - Detecção de Anomalias  
 📄 [`Visualizar PDF`](LAB%2008%20COMPLETO.pdf)  
 > Identificação de anomalias em transações financeiras com R e Power BI.
 
----
+<br>
 
 ### 🔹 Laboratório 09 - Previsão de Produção Industrial  
 📄 [`Visualizar PDF`](LAB%2009%20COMPLETO.pdf)  
 > Previsão de produção com base em IA, considerando turnos e faixas etárias.
 
 
----
+<br>
 
-## 🛠️ Tecnologias
+**Tecnologias**
 
 - Microsoft Power BI
 - Linguagem R
@@ -111,9 +110,12 @@ http://www.linkedin.com/in/larissa-dos-santos-silva-11a285332
 ✉️ larissa.santos.silva9902@gmail.com
 
 
----
+ 
 
-<p align="center">Feito com 🖤 por Larissa dos Santos Silva</p>
+<p align="center">Feito com 🖤 por Larissa dos Santos Silva</p>ghb
+
+<br>
+<br>
 
 <!-- Capa animada inferior -->
 <p align="center">
