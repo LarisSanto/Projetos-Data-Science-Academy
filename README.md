@@ -22,11 +22,7 @@
 </p>
 
 
-## Sobre Mim
 
-Sou **Larissa dos Santos Silva**, apaixonada por dados, BI e storytelling. Aqui compartilho os principais projetos que desenvolvi durante minha formação Microsoft Power BI para Business Intelligence e Ciência de Dados pela Data Science Academy.
-
----
 
 ## 🚀 Projetos
 
@@ -109,12 +105,18 @@ Sou **Larissa dos Santos Silva**, apaixonada por dados, BI e storytelling. Aqui 
 http://www.linkedin.com/in/larissa-dos-santos-silva-11a285332
 ✉️ larissa.santos.silva9902@gmail.com
 
+<br>
 
+## Sobre Mim
+
+Sou **Larissa dos Santos Silva**, apaixonada por dados, BI e storytelling. Aqui compartilho os principais projetos que desenvolvi durante minha formação Microsoft Power BI para Business Intelligence e Ciência de Dados pela Data Science Academy.
+
+---
  
 
 <p align="center">Feito com 🖤 por Larissa dos Santos Silva</p>ghb
 
-<br>
+
 <br>
 
 <!-- Capa animada inferior -->
